@@ -3,5 +3,5 @@
   <component name="Black">
     <option name="sdkName" value="osmnx_env" />
   </component>
-  <component name="ProjectRootManager" version="2" project-jdk-name="osmnx_env" project-jdk-type="Python SDK" />
+  <component name="ProjectRootManager" version="2" project-jdk-name="neatnet_env" project-jdk-type="Python SDK" />
 </project>
