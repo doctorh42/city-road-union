@@ -1,0 +1,7 @@
+PLACE: 金沢市, 石川県, 日本
+filter: ["highway"~"motorway|trunk|primary|secondary"]
+neatnet n_loops: 2
+edges (raw): 16875
+edges (simplified): 259
+total length (km, simplified): 376.74
+nodes (>=6 degree): 0
